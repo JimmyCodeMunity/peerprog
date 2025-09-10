@@ -1,6 +1,4 @@
-import { Input } from "@/components/ui/input";
 import React from "react";
-import { JoinRoomForm } from "../components/JoinRoom";
 import { SparklesPreview } from "../components/Spark";
 
 const StartPage = () => {

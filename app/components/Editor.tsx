@@ -18,11 +18,11 @@ type CursorPosition = {
 };
 
 // State from server when joining a room
-interface RoomState {
-  code?: string;
-  language?: string;
-  users?: number;
-}
+// interface RoomState {
+//   code?: string;
+//   language?: string;
+//   users?: number;
+// }
 
 // Props
 interface EditorProps {
